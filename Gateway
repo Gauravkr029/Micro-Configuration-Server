@@ -2,11 +2,10 @@ spring.application.name=Api-Gateway
 server.port=8084
 
 
-#DataBaseConfiguration
-spring.datasource.url=jdbc:postgresql://localhost:5423/postgres
-spring.datasource.username=postgres
-spring.datasource.password=Gauravkrraj4546@#$
-#JPAConfiguration
+spring.datasource.url=${DB_URL}
+spring.datasource.username=${DB_USERNAME}
+spring.datasource.password=${DB_PASSWORD}
+
 spring.jpa.hibernate.ddl-auto=update
 spring.jpa.show-sql=true
 spring.jpa.properties.hibernate.format_sql=true
